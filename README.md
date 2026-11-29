@@ -1,4 +1,4 @@
-Last updated on 2026-11-29 00-09-28
+Last updated on 2026-11-29 12-04-33
 
 ## 更多资料：[Martini Art Repo](https://github.com/MartiniArt/awesome-seedance-2-prompt)
 
