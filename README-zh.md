@@ -1,4 +1,4 @@
-Last updated on 2026-12-17 12-03-52
+Last updated on 2026-12-18 00-07-56
 
 # Awesome Seedance 2.0 — 提示词精选库 🎬
 
